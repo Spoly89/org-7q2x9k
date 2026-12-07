@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-13",
+  "updated": "2026-12-07",
   "projects": [
     {
       "id": "caq",
@@ -72,6 +72,14 @@
       "title": "Sprudelwasser",
       "due": "",
       "notes": ""
+    },
+    {
+      "id": "t1796666548046",
+      "project": "caq",
+      "status": "todo",
+      "title": "Weekly meeting minutes, Thu 2 pm: expense form 9.5.2 (Global-F-004)",
+      "due": "2026-12-10",
+      "notes": "Put on the weekly meeting minutes: Sascha takes ownership of form 9.5.2 Reimbursement of Expenses. Fix 1: remove the per diem (M&IE, 75% first and last day) footnote; practice is actual cost with receipts, as in the Employee Handbook 3.3. Fix 2: Total Reimbursement adds Advances (=H21+H22), must be Subtotal minus Advances. Two Claude skills (PDF and spreadsheet) are in test to replace the QBD form; one will be chosen."
     }
   ],
   "shopping": [
