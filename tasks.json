@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "projects": [
     {
       "id": "caq",
@@ -86,16 +86,44 @@
     {
       "id": "s1794515931661",
       "title": "Senf",
-      "checked": false,
-      "checkedAt": "",
+      "checked": true,
+      "checkedAt": "2026-12-09",
       "addedOn": "2026-11-12"
     },
     {
       "id": "s1794515935970",
       "title": "Milch",
+      "checked": true,
+      "checkedAt": "2026-12-09",
+      "addedOn": "2026-11-12"
+    },
+    {
+      "id": "s1796855522039",
+      "title": "Mandarinen",
       "checked": false,
       "checkedAt": "",
-      "addedOn": "2026-11-12"
+      "addedOn": "2026-12-09"
+    },
+    {
+      "id": "s1796855556834",
+      "title": "Indisch - Rogan Gosh 2x",
+      "checked": false,
+      "checkedAt": "",
+      "addedOn": "2026-12-09"
+    },
+    {
+      "id": "s1796855623417",
+      "title": "Pizza Margarita",
+      "checked": false,
+      "checkedAt": "",
+      "addedOn": "2026-12-09"
+    },
+    {
+      "id": "s1796855663993",
+      "title": "Fever tree ginger beer",
+      "checked": false,
+      "checkedAt": "",
+      "addedOn": "2026-12-09"
     }
   ]
 }
