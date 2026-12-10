@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "projects": [
     {
       "id": "caq",
@@ -83,20 +83,6 @@
     }
   ],
   "shopping": [
-    {
-      "id": "s1794515931661",
-      "title": "Senf",
-      "checked": true,
-      "checkedAt": "2026-12-09",
-      "addedOn": "2026-11-12"
-    },
-    {
-      "id": "s1794515935970",
-      "title": "Milch",
-      "checked": true,
-      "checkedAt": "2026-12-09",
-      "addedOn": "2026-11-12"
-    },
     {
       "id": "s1796855522039",
       "title": "Mandarinen",
