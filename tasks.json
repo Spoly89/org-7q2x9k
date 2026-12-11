@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "projects": [
     {
       "id": "caq",
@@ -84,31 +84,10 @@
   ],
   "shopping": [
     {
-      "id": "s1796855522039",
-      "title": "Mandarinen",
-      "checked": true,
-      "checkedAt": "2026-12-10",
-      "addedOn": "2026-12-09"
-    },
-    {
-      "id": "s1796855556834",
-      "title": "Indisch - Rogan Gosh 2x",
-      "checked": true,
-      "checkedAt": "2026-12-10",
-      "addedOn": "2026-12-09"
-    },
-    {
       "id": "s1796855623417",
       "title": "Pizza Margarita",
       "checked": false,
       "checkedAt": "",
-      "addedOn": "2026-12-09"
-    },
-    {
-      "id": "s1796855663993",
-      "title": "Fever tree ginger beer",
-      "checked": true,
-      "checkedAt": "2026-12-10",
       "addedOn": "2026-12-09"
     }
   ]
